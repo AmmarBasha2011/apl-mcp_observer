@@ -1,0 +1,20 @@
+{
+  "name": "mcp_observer",
+  "package": "mcp-observer",
+  "version": "1.0.0",
+  "title": "مكتبة mcp_observer — مكتبة mcp_observer للغة APL للغة APL",
+  "description": "مكتبة mcp_observer للغة APL. كلمات عربية للغة APL تلف حزمة mcp_observer.",
+  "entry": "mcp_observer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcp-observer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcp_observer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcp_observer"
+}
