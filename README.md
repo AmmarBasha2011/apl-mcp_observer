@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mcp_observer للغة APL
 
 مكتبة mcp_observer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_observer`.
